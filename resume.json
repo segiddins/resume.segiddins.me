@@ -2,12 +2,9 @@
   "contact": {
     "name": "Samuel E. Giddins",
     "address": {
-      "street": "5454 South Shore Drive Apt. 408",
       "city": "Chicago",
-      "state": "Illinois",
-      "zip": "60615"
+      "state": "Illinois"
     },
-    "phone": "(917) 887 - 3993",
     "website": "segiddins.me",
     "email": "segiddins@segiddins.me"
   },
